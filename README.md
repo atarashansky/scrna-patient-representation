@@ -22,23 +22,23 @@ table is [`benchmark/leaderboard.csv`](benchmark/leaderboard.csv). The table bel
 <!-- leaderboard:start -->
 | Rank | Method | Family | Cohorts | Mean AUROC | Average rank |
 |---|---|---|---|---|---|
-| 1 | Multi-resolution blocks (from the maintainers) (`ours_v3`) | From the maintainers | 35 / 35 | 0.719 | 22.2 |
-| 2 | Blocks + bag networks (from the maintainers) (`ours_v4`) | From the maintainers | 28 / 35 | 0.723 | 23.2 |
-| 3 | All simple blocks, late fusion (`simple_all+f`) | Simple baselines | 35 / 35 | 0.710 | 26.7 |
+| 1 | Multi-resolution blocks (from the maintainers) (`ours_v3`) | From the maintainers | 35 / 35 | 0.719 | 22.1 |
+| 2 | Blocks + bag networks (from the maintainers) (`ours_v4`) | From the maintainers | 29 / 35 | 0.721 | 23.7 |
+| 3 | All simple blocks, late fusion (`simple_all+f`) | Simple baselines | 35 / 35 | 0.710 | 26.8 |
 | 4 | All simple blocks, one model (`simple_all`) | Simple baselines | 30 / 35 | 0.706 | 27.3 |
 | 5 | Max-pooling network, tuned (`mil_max~tuned`) | Bag-of-cells networks | 29 / 35 | 0.714 | 27.8 |
-| 6 | Gated attention MIL (`mil_gated`) | Bag-of-cells networks | 30 / 35 | 0.706 | 29.7 |
+| 6 | Gated attention MIL (`mil_gated`) | Bag-of-cells networks | 30 / 35 | 0.706 | 29.6 |
 | 7 | Geneformer V2-104M, per-cell MLP, averaged (`geneformer_v2~cellmlp`) | Foundation models | 29 / 35 | 0.713 | 29.9 |
 | 8 | DTFD-MIL (`mil_dtfd`) | Bag-of-cells networks | 30 / 35 | 0.705 | 30.3 |
 | 9 | ACMIL (`mil_acmil`) | Bag-of-cells networks | 30 / 35 | 0.708 | 30.6 |
 | 10 | CLAM (`mil_clam`) | Bag-of-cells networks | 30 / 35 | 0.701 | 30.9 |
-| 11 | Pseudobulk, random forest (`pseudobulk+rf`) | Simple baselines | 35 / 35 | 0.703 | 31.2 |
+| 11 | Pseudobulk, random forest (`pseudobulk+rf`) | Simple baselines | 35 / 35 | 0.703 | 31.1 |
 | 12 | Attention MIL (`mil_abmil`) | Bag-of-cells networks | 35 / 35 | 0.705 | 31.3 |
 | 13 | Parametric UMAP, per cell type + composition, late fusion (`pumap_ctfc+f`) | Published sample representations | 29 / 35 | 0.695 | 32.0 |
-| 14 | Attention MIL, tuned (`mil_abmil~tuned`) | Bag-of-cells networks | 28 / 35 | 0.705 | 32.2 |
-| 15 | Attention MIL (`mil_abmil@uce4`) | Foundation models | 28 / 35 | 0.703 | 32.5 |
+| 14 | Attention MIL (`mil_abmil@uce4`) | Foundation models | 29 / 35 | 0.703 | 32.1 |
+| 15 | Attention MIL, tuned (`mil_abmil~tuned`) | Bag-of-cells networks | 28 / 35 | 0.705 | 32.1 |
 
-74 methods with results on at least 18 of 35 cohorts are ranked; 120 methods are on the page. Snapshot of 2026-12-28 06:37.
+74 methods with results on at least 18 of 35 cohorts are ranked; 120 methods are on the page. Snapshot of 2026-12-28 07:00.
 <!-- leaderboard:end -->
 
 Read this table with the limitations below in mind: cohorts are small, differences between neighbouring rows are mostly
