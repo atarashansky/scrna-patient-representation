@@ -1,0 +1,11 @@
+# Optional, on top of requirements.txt. Versions are the ones installed where the results were produced.
+# Bag-of-cells networks (bench.py mil_*, sc_*, ~cellmlp, ours_v4) and learned embeddings (spr/embed2.py); the results used a CUDA build.
+torch==2.11.0
+# Foundation-model embeddings (fm/): Geneformer needs transformers; PULSAR (fm/pulsar_embed.py) needs safetensors and the PULSAR
+# source under third_party/pulsar (not shipped). Model weights are not shipped either: see REPRODUCE.md, "Known gaps".
+transformers==5.20.1
+safetensors==0.8.0
+# TabPFN rows (<rep>+tabpfn). Run from a separate environment (envs/tabpfn in the working tree) with the v2 classifier
+# weights at models/tabpfn_v2/tabpfn-v2-classifier.ckpt (spr/protocol.py, _tabpfn).
+tabpfn==2.1.3
+# report/maps.py (an early report page, not part of the benchmark) needs one more package that is not listed here; see its first lines.

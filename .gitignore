@@ -1,0 +1,30 @@
+data/
+raw/
+runs/
+*.h5ad
+*.npy
+*.npz
+*.pt
+*.ckpt
+__pycache__/
+.env
+envs/
+models/
+third_party/
+# the shareable snapshot written by tools/export_benchmark.py is tracked, binary files included
+!benchmark/**/*.npy
+!benchmark/**/*.npz
+# lock files and scratch output of running jobs
+results/.*.lock
+results/*.tmp
+results/log_*.txt
+
+# local only
+report/
+/splits/
+results/auc.csv
+results/auc_v1_archive.csv
+results/table_all.csv
+results/v2_before_*.csv
+tests/test_synthetic.py
+docs/survival/

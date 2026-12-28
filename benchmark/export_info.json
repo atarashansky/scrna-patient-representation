@@ -1,0 +1,37 @@
+{
+ "exported": "2026-12-28 06:37",
+ "cohorts": 35,
+ "methods": 164,
+ "methods_on_page": 120,
+ "cohort_method_pairs": 3760,
+ "result_rows": 61320,
+ "leaderboard_rows": 74,
+ "leaderboard_min_cohorts": 18,
+ "megabytes": {
+  "splits": 0.3,
+  "oof": 18.1,
+  "features": 47.3
+ },
+ "not_exported": [
+  [
+   "icb_alvarez_breckenridge",
+   "features",
+   "listed in tools/features_not_redistributed.txt"
+  ],
+  [
+   "icb_bassez",
+   "features",
+   "listed in tools/features_not_redistributed.txt"
+  ],
+  [
+   "icb_pozniak",
+   "features",
+   "listed in tools/features_not_redistributed.txt"
+  ],
+  [
+   "nsclc_pbmc_zenodo_24585234",
+   "features",
+   "listed in tools/features_not_redistributed.txt"
+  ]
+ ]
+}

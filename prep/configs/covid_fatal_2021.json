@@ -1,0 +1,4 @@
+{"name": "covid_dsm_2021", "file": "raw/cellxgene/fatal_covid.h5ad", "patient": "donor_id", "celltype": "author_cell_type",
+ "filter": {"timepoint": ["T0"]}, "label": {"col": "dsm_severity_score_group", "pos": ["DSM_high"], "neg": ["DSM_low"]},
+ "citation": "Fatal COVID-19 time course, Cell (2021), doi:10.1016/j.cell.2021.02.018", "source": "CELLxGENE 3c83c0d9-af52-4f4b-96cf-a4d20ebdfb63",
+ "note": "T and B cells from blood, first time point (T0); label is the study's disease-severity-metric group, high vs low."}

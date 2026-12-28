@@ -1,0 +1,6 @@
+# Cohorts whose derived patient-level feature tables are not shipped until the licence of the source is confirmed.
+# Splits, labels and out-of-fold scores are shipped for every cohort; the features can be rebuilt with prep/ and build_blocks.py.
+icb_pozniak                  # curated resource lists CC-BY-NC-SA-4.0
+icb_bassez                   # same curated collection, licence not recorded
+icb_alvarez_breckenridge     # same curated collection, licence not recorded
+nsclc_pbmc_zenodo_24585234   # Zenodo licence not recorded

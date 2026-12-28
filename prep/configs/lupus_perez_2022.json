@@ -1,0 +1,4 @@
+{"name": "lupus_perez_2022", "file": "raw/cellxgene/perez_lupus.h5ad", "patient": "donor_id", "sample": "sample_uuid", "celltype": "ct_cov", "celltype_major": "author_cell_type",
+ "label": {"col": "disease", "pos": ["systemic lupus erythematosus"], "neg": ["normal"]}, "one_per_patient": true, "cap": 1000,
+ "citation": "Perez et al., Science (2022), doi:10.1126/science.abf1970", "source": "CELLxGENE c55dc602-d168-4d15-acc1-5de4f2f5d551",
+ "note": "Blood mononuclear cells; lupus against healthy, a disease-against-control task and not an outcome. Processing batch is confounded with the label (batch 1 is all controls)."}

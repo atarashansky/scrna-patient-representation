@@ -1,0 +1,4 @@
+{"name": "tnbc_yan_2026", "file": "raw/cellxgene/yan_tnbc_chemo.h5ad", "patient": "donor_id", "celltype": "cell_state", "celltype_major": "author_cell_type",
+ "label": {"col": "pCR_status", "pos": ["pCR"], "neg": ["RD"]},
+ "citation": "Yan et al., Nature (2026), doi:10.1038/s41586-026-10469-9", "source": "CELLxGENE dataset e94bd3cc-6271-424a-baac-12f8eb320a0e",
+ "note": "Pre-treatment triple-negative breast tumours, neoadjuvant chemotherapy; label is pathological complete response (pCR) vs residual disease (RD); donors marked Excluded are dropped. HELD OUT: not to be used for method design."}

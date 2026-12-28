@@ -1,0 +1,5 @@
+{"name": "covid_ren_2021", "file": "raw/cellxgene/ren_covid.h5ad", "sample": "sampleID", "patient": "donor_id", "celltype": "celltype", "celltype_major": "majorType",
+ "filter": {"Sample type": ["fresh PBMC", "frozen PBMC"], "Sample time": ["progression"]}, "one_per_patient": true,
+ "label": {"col": "CoVID-19 severity", "pos": ["severe/critical"], "neg": ["mild/moderate"]},
+ "citation": "Ren et al., Cell (2021), doi:10.1016/j.cell.2021.01.053", "source": "CELLxGENE (ren_covid.h5ad)",
+ "note": "Blood mononuclear cells sampled during disease progression (not convalescence); label is severe/critical vs mild/moderate; one sample per patient (the one with most cells)."}

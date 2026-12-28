@@ -1,0 +1,218 @@
+{
+ "mil_abmil": [
+  [
+   "Ilse et al., Attention-based deep multiple instance learning (2018)",
+   "https://arxiv.org/abs/1802.04712"
+  ]
+ ],
+ "mil_gated": [
+  [
+   "Ilse et al., Attention-based deep multiple instance learning (2018)",
+   "https://arxiv.org/abs/1802.04712"
+  ]
+ ],
+ "mil_clam": [
+  [
+   "Lu et al., Nat Biomed Eng (2021)",
+   "https://doi.org/10.1038/s41551-020-00682-w"
+  ]
+ ],
+ "mil_dsmil": [
+  [
+   "Li et al., Dual-stream MIL (2020)",
+   "https://arxiv.org/abs/2011.08939"
+  ]
+ ],
+ "mil_trans": [
+  [
+   "Shao et al., TransMIL (2021)",
+   "https://arxiv.org/abs/2106.00908"
+  ]
+ ],
+ "mil_dtfd": [
+  [
+   "Zhang et al., DTFD-MIL (2022)",
+   "https://arxiv.org/abs/2203.12081"
+  ]
+ ],
+ "mil_acmil": [
+  [
+   "Zhang et al., Attention-challenging MIL (2023)",
+   "https://arxiv.org/abs/2311.07125"
+  ]
+ ],
+ "mil_abmil_aem": [
+  [
+   "Zhang et al., AEM: attention entropy maximization (2024)",
+   "https://arxiv.org/abs/2406.15303"
+  ]
+ ],
+ "mil_abmil_recipe": [
+  [
+   "Dasdelen et al., Re-mixing embeddings for patient augmentation (2026)",
+   "https://arxiv.org/abs/2606.25770"
+  ]
+ ],
+ "mil_abmil_recipe_sel": [
+  [
+   "Dasdelen et al., Re-mixing embeddings for patient augmentation (2026)",
+   "https://arxiv.org/abs/2606.25770"
+  ]
+ ],
+ "mil_mixmil": [
+  [
+   "Engelmann et al., Mixed models with multiple instance learning (2023)",
+   "https://arxiv.org/abs/2311.02455"
+  ]
+ ],
+ "sc_scrat": [
+  [
+   "Mao et al., Bioinformatics (2024)",
+   "https://doi.org/10.1093/bioinformatics/btae067"
+  ]
+ ],
+ "sc_cloudpred": [
+  [
+   "He et al., CloudPred (2021)",
+   "https://arxiv.org/abs/2110.07069"
+  ]
+ ],
+ "sc_protocell": [
+  [
+   "Xiong et al., Bioinformatics (2023)",
+   "https://doi.org/10.1093/bioinformatics/btad493"
+  ]
+ ],
+ "sc_protocell_noct": [
+  [
+   "Xiong et al., Bioinformatics (2023)",
+   "https://doi.org/10.1093/bioinformatics/btad493"
+  ]
+ ],
+ "sc_scmild": [
+  [
+   "Jeong et al., scMILD, bioRxiv (2025)",
+   "https://doi.org/10.1101/2025.01.09.632256"
+  ]
+ ],
+ "sc_hier_cta": [
+  [
+   "Do and Lähdesmäki, Bioinformatics (2025)",
+   "https://doi.org/10.1093/bioinformatics/btaf241"
+  ]
+ ],
+ "sc_hier_ha": [
+  [
+   "Do and Lähdesmäki, Bioinformatics (2025)",
+   "https://doi.org/10.1093/bioinformatics/btaf241"
+  ]
+ ],
+ "sc_cellcnn": [
+  [
+   "Arvaniti and Claassen, Nat Commun (2017)",
+   "https://doi.org/10.1038/ncomms14825"
+  ]
+ ],
+ "gloscope": [
+  [
+   "Wang et al., Genome Biol (2024)",
+   "https://doi.org/10.1186/s13059-024-03398-1"
+  ]
+ ],
+ "pilot": [
+  [
+   "Joodaki et al., Mol Syst Biol",
+   "https://doi.org/10.1038/s44320-023-00003-8"
+  ]
+ ],
+ "cna": [
+  [
+   "Reshef et al., Nat Biotechnol",
+   "https://doi.org/10.1038/s41587-021-01066-4"
+  ]
+ ],
+ "scslide": [
+  [
+   "Jiang et al., Cell (2026)",
+   "https://doi.org/10.1016/j.cell.2026.10.018"
+  ]
+ ],
+ "scslide_pls": [
+  [
+   "Jiang et al., Cell (2026)",
+   "https://doi.org/10.1016/j.cell.2026.10.018"
+  ]
+ ],
+ "scitd": [
+  [
+   "Mitchel et al., Nat Biotechnol (2024)",
+   "https://doi.org/10.1038/s41587-024-02411-z"
+  ]
+ ],
+ "precise": [
+  [
+   "Pinhasi and Yizhak, npj Precis Oncol (2025)",
+   "https://doi.org/10.1038/s41698-025-00883-z"
+  ]
+ ],
+ "mfa_ct": [
+  [
+   "Ramirez Flores et al., eLife (2023)",
+   "https://doi.org/10.7554/eLife.93161"
+  ]
+ ],
+ "pumap_mean": [
+  [
+   "Sainburg et al., Parametric UMAP (2020)",
+   "https://arxiv.org/abs/2009.12981"
+  ]
+ ],
+ "pumap_ctfc+f": [
+  [
+   "Sainburg et al., Parametric UMAP (2020)",
+   "https://arxiv.org/abs/2009.12981"
+  ]
+ ],
+ "Geneformer v1": [
+  [
+   "Theodoris et al., Nature (2023)",
+   "https://doi.org/10.1038/s41586-023-06139-9"
+  ]
+ ],
+ "Geneformer v2": [
+  [
+   "Theodoris et al., Nature (2023)",
+   "https://doi.org/10.1038/s41586-023-06139-9"
+  ]
+ ],
+ "Geneformer v2 large": [
+  [
+   "Theodoris et al., Nature (2023)",
+   "https://doi.org/10.1038/s41586-023-06139-9"
+  ]
+ ],
+ "Geneformer v2 cancer": [
+  [
+   "Theodoris et al., Nature (2023)",
+   "https://doi.org/10.1038/s41586-023-06139-9"
+  ]
+ ],
+ "scGPT": [
+  [
+   "Cui et al., Nat Methods (2024)",
+   "https://doi.org/10.1038/s41592-024-02201-0"
+  ]
+ ],
+ "UCE": [
+  [
+   "Rosen et al., Universal Cell Embeddings, bioRxiv (2023)",
+   "https://doi.org/10.1101/2023.11.28.568918"
+  ]
+ ],
+ "scVI (Census)": [
+  [
+   "Lopez et al., Nat Methods (2018)",
+   "https://doi.org/10.1038/s41592-018-0229-2"
+  ]
+ ]
+}

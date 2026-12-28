@@ -1,0 +1,48 @@
+{
+ "name": "ad_dharshini_2026",
+ "file": "raw/cellxgene/ad_resilience.h5ad",
+ "counts": "raw",
+ "sample": "sample",
+ "patient": "donor_id",
+ "celltype": "Author_Annotation",
+ "celltype_major": "Major_celltypes",
+ "filter": {
+  "Brain.Region": [
+   "Frontal Cx (BA9)"
+  ],
+  "SORT": [
+   "NeuN"
+  ],
+  "assay": [
+   "Drop-seq"
+  ]
+ },
+ "label": {
+  "col": "Disease.Group",
+  "pos": [
+   "high"
+  ],
+  "neg": [
+   "int",
+   "low"
+  ]
+ },
+ "sample_cols": {
+  "braak": "Braak.stage",
+  "np_diagnosis": "NP.Diagonis",
+  "amyloid": "Amyloid",
+  "assay": "assay",
+  "age_group": "Age_group",
+  "sex": "sex",
+  "pmi_group": "PMI_group",
+  "rin_group": "RIN_group"
+ },
+ "citation": "Dharshini et al., Nat Commun (2026), doi:10.1038/s41467-026-68920-4, PMID 41620473 (full text read at Europe PMC PMC12963381)",
+ "source": "CELLxGENE dataset file 7bfa165b-b3af-4f84-9a89-ca22d3e093f3.h5ad ('all cells', collection 0d35c0fd-ef0b-4b70-bce6-645a4660e5fa), stored as raw/cellxgene/ad_resilience.h5ad",
+ "label_text": "Disease.Group is the authors' neuropathology group (paper Methods): high = Braak V-VI with moderate or abundant neuritic plaques; int = Braak III-IV with diffuse or sparse neuritic plaques; low = no pathology, low AD neuropathologic change, or primary age-related tauopathy. The binary cut (high against the rest) is ours; the three groups are in samples.csv `detail` and the Braak stage in `braak`. This is a post-mortem pathology grade, not a clinical outcome: no cognitive score is in the file.",
+ "timing": "not a treatment cohort: post-mortem brain tissue; the label is the neuropathological stage of the same brain",
+ "treatment": "none",
+ "tissue": "post-mortem prefrontal cortex (Brodmann area 9), nuclei sorted for NeuN (neuron-enriched: about 97% of the kept nuclei are neurons)",
+ "assay": "single-nucleus Drop-seq (the 10x libraries of the same study are not used)",
+ "note": "Sample selection, fixed without the label: the study has 243 libraries from 46 donors across three cortical areas (BA9, BA7, BA17), two sortings (all nuclei, NeuN+) and three platforms (Drop-seq, 10x v2, 10x v3). Kept: BA9 (the area with most donors), NeuN+ sorting, Drop-seq only, and per donor the library with most nuclei (16 donors have 2 or 3 such libraries). Platforms are not mixed because in BA9 NeuN+ the 10x-only donors are 7 not-high vs 1 high; restricting to Drop-seq drops those 8 donors (and 4 more without a BA9 NeuN+ library), leaving 34 of 46. Class 0 mixes int (10 donors, all neuropathological AD) and low (10 donors). Associations with the label among the kept donors: age (under 70: 9 not-high vs 2 high), sex (male 9 vs 4), post-mortem interval over 20 h (6 vs 1); nuclei per library before capping: median about 1,100 in both classes. Sequencing batch (37 batches per the paper) is not in the file. Drop-seq nuclei are shallow. Only neurons are well represented, so cell-type composition features see little beyond neuronal subtypes. celltype = Author_Annotation, celltype_major = Major_celltypes."
+}

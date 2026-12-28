@@ -1,0 +1,5 @@
+{"name": "covid_ifn_2021", "file": "raw/cellxgene/ifn_covid.h5ad", "patient": "donor_id", "celltype": "ct2", "celltype_major": "ct1",
+ "filter": {"COVID_status": ["Positive"], "timepoint": ["0"]},
+ "label": {"col": "NIH_clinical", "pos": ["Critical", "Severe"], "neg": ["Moderate"]},
+ "citation": "van der Wijst et al., Sci Transl Med (2021), doi:10.1126/scitranslmed.abh2624", "source": "CELLxGENE (ifn_covid.h5ad)",
+ "note": "Blood mononuclear cells of SARS-CoV-2-positive in-patients at enrolment (day 0); label is the NIH clinical class, severe or critical vs moderate, fixed before any result was seen to match the other COVID cohorts."}

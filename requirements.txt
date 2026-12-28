@@ -1,0 +1,8 @@
+# Core: enough for verify.py, examples/, tools/export_benchmark.py, the converters in prep/, prep_cache.py, build_blocks.py and the
+# bench.py rows that need no network (simple baselines, blocks, selection rows). Versions are the ones the results were produced
+# with (Python 3.13.2).
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.17.1
+scikit-learn==1.8.0
+h5py==3.16.0

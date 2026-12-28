@@ -1,0 +1,43 @@
+{
+ "name": "ad_microglia_lee_2026",
+ "file": "raw/cellxgene/ad_microglia.h5ad",
+ "counts": "raw",
+ "patient": "donor_id",
+ "celltype": "subtype",
+ "celltype_major": "subclass",
+ "label": {
+  "col": "Braak",
+  "pos": [
+   "5.0",
+   "6.0"
+  ],
+  "neg": [
+   "0.0",
+   "1.0",
+   "2.0",
+   "3.0",
+   "4.0"
+  ]
+ },
+ "sample_cols": {
+  "dx": "dx",
+  "disease": "disease",
+  "cerad": "CERAD",
+  "dementia": "dementia",
+  "source": "Source",
+  "sequencing": "Sequencing",
+  "assay": "assay",
+  "sex": "sex",
+  "age": "development_stage",
+  "ancestry": "genetic_ancestry",
+  "pmi": "PMI"
+ },
+ "citation": "Lee et al., Nat Genet (2026), doi:10.1038/s41588-026-02716-6, PMID 42581323. Only the abstract (Europe PMC) and the CELLxGENE collection page were read: the article is behind a subscription",
+ "source": "CELLxGENE dataset file 952b77ff-4717-425e-b1e2-7257f49ad07c.h5ad ('Fresh ex vivo myeloid single cell RNA-seq from human prefrontal cortex', collection f6ea32cb-a10e-46ba-ba39-38d469c9cade), stored as raw/cellxgene/ad_microglia.h5ad. The collection's second file (frozen nuclei, 1,469 donors) is not used",
+ "label_text": "Braak is a numeric obs column (0 to 6), read as the Braak neurofibrillary-tangle stage: V-VI = 1, 0-IV = 0; the 17 donors without a value are dropped. The cut matches ad_dharshini_2026. The file does not document its columns and the paper's methods were not readable, so the columns `dementia` (0 / 0.5 / 1) and `CERAD` (-1, 1 to 4) are carried in samples.csv but NOT used: their coding is not confirmed. This is a post-mortem pathology grade, not a clinical outcome.",
+ "timing": "not a treatment cohort: post-mortem (fresh autopsy) brain tissue; the label is the neuropathological stage of the same brain",
+ "treatment": "none",
+ "tissue": "prefrontal cortex, fresh tissue; myeloid cells only (microglia and perivascular macrophages)",
+ "assay": "10x 3' v3 (104 kept donors) and v2 (16), cells",
+ "note": "SINGLE LINEAGE: every cell is a microglial cell or a perivascular macrophage, so cell-type composition is composition of microglial states. The label is close to the diagnosis: all 33 CTRL donors and 26 of 29 OTH (other CNS disorder) donors are class 0, AD donors are 35 class 1 / 23 class 0 (column dx), so the task is largely Alzheimer's against the rest. Batch-like variables are balanced (class 1 / class 0): source RS 12 / 27, VA 26 / 55; sequencing MSSM 6 / 6, NYGC 32 / 76; 10x v2 7 / 9, v3 31 / 73. Cells per donor before capping: median 3,636 in class 1 and 3,466 in class 0. The file has no sample or library id; sample = donor_id, one per donor. Possible donor overlap with ad_dharshini_2026 cannot be excluded from the public files: that study took some brains from the Mount Sinai Brain Bank and this one was sequenced at Mount Sinai; donor ids differ and the tissue preparation differs (fresh cells here, frozen NeuN+ nuclei there). celltype = subtype (13 states), celltype_major = subclass."
+}
