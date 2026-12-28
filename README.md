@@ -26,19 +26,19 @@ table is [`benchmark/leaderboard.csv`](benchmark/leaderboard.csv). The table bel
 | 2 | Multi-resolution blocks (from the maintainers) (`ours_v3`) | From the maintainers | 35 / 35 | 0.719 | 25.8 |
 | 3 | All simple blocks, late fusion (`simple_all+f`) | Simple baselines | 35 / 35 | 0.710 | 31.6 |
 | 4 | All simple blocks, one model (`simple_all`) | Simple baselines | 31 / 35 | 0.706 | 32.5 |
-| 5 | Max-pooling network, tuned (`mil_max~tuned`) | Bag-of-cells networks | 29 / 35 | 0.715 | 33.2 |
-| 6 | Max-pooling network (`mil_max@uce33`) | Foundation models | 19 / 35 | 0.709 | 35.7 |
-| 7 | Pseudobulk, random forest (`pseudobulk+rf`) | Simple baselines | 35 / 35 | 0.703 | 36.3 |
-| 8 | Gated attention MIL (`mil_gated`) | Bag-of-cells networks | 31 / 35 | 0.706 | 36.4 |
-| 9 | Geneformer V2-104M, per-cell MLP, averaged (`geneformer_v2~cellmlp`) | Foundation models | 32 / 35 | 0.709 | 36.5 |
-| 10 | DTFD-MIL (`mil_dtfd`) | Bag-of-cells networks | 31 / 35 | 0.705 | 36.8 |
-| 11 | Attention MIL (`mil_abmil`) | Bag-of-cells networks | 35 / 35 | 0.705 | 36.9 |
-| 12 | ACMIL (`mil_acmil`) | Bag-of-cells networks | 31 / 35 | 0.708 | 37.2 |
-| 13 | CLAM (`mil_clam`) | Bag-of-cells networks | 31 / 35 | 0.701 | 37.2 |
-| 14 | UCE 33-layer, per-cell MLP, averaged (`uce33~cellmlp`) | Foundation models | 19 / 35 | 0.707 | 37.7 |
-| 15 | Attention MIL, tuned (`mil_abmil~tuned`) | Bag-of-cells networks | 29 / 35 | 0.705 | 38.0 |
+| 5 | Max-pooling network, tuned (`mil_max~tuned`) | Bag-of-cells networks | 29 / 35 | 0.715 | 33.1 |
+| 6 | Geneformer V2-104M, per-cell MLP, averaged (`geneformer_v2~cellmlp`) | Foundation models | 33 / 35 | 0.709 | 35.2 |
+| 7 | Max-pooling network (`mil_max@uce33`) | Foundation models | 19 / 35 | 0.709 | 35.7 |
+| 8 | Pseudobulk, random forest (`pseudobulk+rf`) | Simple baselines | 35 / 35 | 0.703 | 36.3 |
+| 9 | Gated attention MIL (`mil_gated`) | Bag-of-cells networks | 31 / 35 | 0.706 | 36.4 |
+| 10 | Attention MIL (`mil_abmil`) | Bag-of-cells networks | 35 / 35 | 0.705 | 36.8 |
+| 11 | DTFD-MIL (`mil_dtfd`) | Bag-of-cells networks | 31 / 35 | 0.705 | 36.8 |
+| 12 | CLAM (`mil_clam`) | Bag-of-cells networks | 31 / 35 | 0.701 | 37.2 |
+| 13 | ACMIL (`mil_acmil`) | Bag-of-cells networks | 31 / 35 | 0.708 | 37.2 |
+| 14 | Attention MIL, tuned (`mil_abmil~tuned`) | Bag-of-cells networks | 29 / 35 | 0.705 | 38.0 |
+| 15 | All simple blocks, TabPFN (`simple_all+tabpfn`) | Simple baselines | 35 / 35 | 0.697 | 38.4 |
 
-90 methods with results on at least 18 of 35 cohorts are ranked; 121 methods are on the page. Snapshot of 2026-12-28 19:28.
+90 methods with results on at least 18 of 35 cohorts are ranked; 122 methods are on the page. Snapshot of 2026-12-28 21:46.
 <!-- leaderboard:end -->
 
 Read this table with the limitations below in mind: cohorts are small, differences between neighbouring rows are mostly
