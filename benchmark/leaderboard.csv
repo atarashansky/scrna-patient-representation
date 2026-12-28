@@ -1,82 +1,91 @@
 rank,method,name,family,from_maintainers,cohorts,cohorts_total,mean_auroc,mean_auroc_adjusted,mean_auroc_pooled,beats,average_rank
-1,ours_v4,Blocks + bag networks,From the maintainers,True,33,35,0.7238,0.7197,0.7209,0.7177,23.58
-2,ours_v3,Multi-resolution blocks,From the maintainers,True,35,35,0.7185,0.7185,0.7171,0.7177,23.59
-3,simple_all+f,"All simple blocks, late fusion",Simple baselines,False,35,35,0.7103,0.7103,0.7073,0.6533,28.74
-4,simple_all,"All simple blocks, one model",Simple baselines,False,31,35,0.7156,0.7052,0.7005,0.642,29.64
-5,mil_max~tuned,"Max-pooling network, tuned",Bag-of-cells networks,False,29,35,0.7202,0.7139,0.6993,0.6358,30.13
-6,geneformer_v2~cellmlp,"Geneformer V2-104M, per-cell MLP, averaged",Foundation models,False,31,35,0.7109,0.7087,0.6934,0.6034,32.73
-7,mil_gated,Gated attention MIL,Bag-of-cells networks,False,31,35,0.7158,0.7054,0.6996,0.602,32.84
-8,mil_acmil,ACMIL,Bag-of-cells networks,False,30,35,0.7111,0.7081,0.6895,0.5995,33.04
-9,mil_dtfd,DTFD-MIL,Bag-of-cells networks,False,31,35,0.7146,0.7042,0.6986,0.5952,33.38
-10,pseudobulk+rf,"Pseudobulk, random forest",Simple baselines,False,35,35,0.7033,0.7033,0.6839,0.5931,33.55
-11,mil_abmil,Attention MIL,Bag-of-cells networks,False,35,35,0.7046,0.7046,0.6897,0.5928,33.57
-12,mil_clam,CLAM,Bag-of-cells networks,False,31,35,0.7111,0.7007,0.6979,0.5894,33.85
-13,mil_abmil@uce4,Attention MIL,Foundation models,False,30,35,0.7004,0.702,0.6909,0.582,34.44
-14,mil_abmil~tuned,"Attention MIL, tuned",Bag-of-cells networks,False,29,35,0.7107,0.7045,0.6907,0.5817,34.47
-15,simple_all+tabpfn,"All simple blocks, TabPFN",Simple baselines,False,35,35,0.6967,0.6967,0.671,0.5735,35.12
-16,ctpca_fc+f,"Mean per cell type + composition, late fusion",Simple baselines,False,35,35,0.6978,0.6978,0.6936,0.5708,35.33
-17,pumap_ctfc+f,"Parametric UMAP, per cell type + composition, late fusion",Published sample representations,False,30,35,0.7075,0.6938,0.7003,0.5681,35.55
-18,mil_trans,Transformer MIL,Bag-of-cells networks,False,29,35,0.7134,0.7071,0.6944,0.5653,35.77
-19,pca~cellmlp,"Per-cell MLP, averaged",Bag-of-cells networks,False,35,35,0.7036,0.7036,0.6858,0.5619,36.04
-20,mil_abmil@path,Attention MIL,Bag-of-cells networks,False,30,35,0.6996,0.6966,0.6851,0.5594,36.25
-21,composition+tabpfn,"Cell-type composition, TabPFN",Simple baselines,False,33,35,0.6946,0.6888,0.6682,0.5579,36.37
-22,uce4~cellmlp,"UCE 4-layer, per-cell MLP, averaged",Foundation models,False,30,35,0.697,0.6985,0.6788,0.5577,36.38
-23,mil_max,Max-pooling network,Bag-of-cells networks,False,35,35,0.695,0.695,0.6836,0.5573,36.42
-24,mil_max@uce4,Max-pooling network,Foundation models,False,30,35,0.6904,0.6919,0.6826,0.5558,36.53
-25,kme,Kernel mean embedding,Published sample representations,False,35,35,0.6953,0.6953,0.6787,0.555,36.6
-26,mil_max@path,Max-pooling network,Bag-of-cells networks,False,30,35,0.6931,0.69,0.6791,0.5532,36.74
-27,scslide,scSLIDE,Published sample representations,False,29,35,0.7143,0.7023,0.693,0.5504,36.97
-28,pseudobulk,Pseudobulk,Simple baselines,False,35,35,0.695,0.695,0.6831,0.5482,37.15
-29,mil_abmil@geneformer_v2,Attention MIL,Foundation models,False,30,35,0.6902,0.6919,0.6796,0.5465,37.28
-30,best10_any,Best 10 features of any kind,Simple baselines,False,35,35,0.683,0.683,0.6805,0.5459,37.33
-31,scgpt~cellmlp,"scGPT (whole-human), per-cell MLP, averaged",Foundation models,False,30,35,0.6853,0.6869,0.6697,0.5426,37.59
-32,mil_mean,Mean-pooling network,Bag-of-cells networks,False,35,35,0.695,0.695,0.6817,0.5398,37.82
-33,geneformer_v2_ctfc+f,"Geneformer V2-104M, mean per cell type + composition, late fusion",Foundation models,False,31,35,0.6749,0.6727,0.6711,0.5277,38.78
-34,mil_mean@path,Mean-pooling network,Bag-of-cells networks,False,30,35,0.696,0.693,0.6791,0.5242,39.06
-35,scvi_census~cellmlp,"scVI (Census 2024-02-12), per-cell MLP, averaged",Foundation models,False,30,35,0.686,0.6873,0.6694,0.5224,39.21
-36,mil_dsmil,DSMIL,Bag-of-cells networks,False,35,35,0.6925,0.6925,0.6768,0.5158,39.74
-37,ct_pseudobulk_comp+f,"Pseudobulk per cell type + composition, late fusion",Simple baselines,False,35,35,0.6843,0.6843,0.6819,0.5108,40.13
-38,uce4_ctfc+f,"UCE 4-layer, mean per cell type + composition, late fusion",Foundation models,False,30,35,0.6611,0.6626,0.6623,0.5091,40.27
-39,mil_abmil@scgpt,Attention MIL,Foundation models,False,29,35,0.6907,0.6863,0.6752,0.5057,40.54
-40,pca_mean+tabpfn,"Mean of cells, TabPFN",Simple baselines,False,33,35,0.692,0.6879,0.6602,0.5023,40.81
-41,composition,Cell-type composition,Simple baselines,False,35,35,0.6674,0.6674,0.6599,0.4939,41.49
-42,ct_pca_concat,Mean per cell type,Simple baselines,False,35,35,0.683,0.683,0.6727,0.4913,41.69
-43,ctgene_de,"Cell type x gene, differential selection",Simple baselines,False,33,35,0.6703,0.6662,0.6576,0.4908,41.73
-44,best10_ctgenes,Best 10 cell type x gene features,Simple baselines,False,35,35,0.6661,0.6661,0.6599,0.4897,41.82
-45,mfa_ct,MOFAcell-style factors,Published sample representations,False,35,35,0.6723,0.6723,0.6577,0.4888,41.89
-46,sc_hier_cta,Hierarchical cell-type attention,Bag-of-cells networks,False,30,35,0.6931,0.6901,0.6777,0.4846,42.23
-47,pca_tail,Tails of cells,Simple baselines,False,31,35,0.6963,0.686,0.6729,0.4846,42.23
-48,scvi_census_ctfc+f,"scVI (Census 2024-02-12), mean per cell type + composition, late fusion",Foundation models,False,30,35,0.6655,0.6668,0.6672,0.483,42.36
-49,mil_abmil@scvi_census,Attention MIL,Foundation models,False,29,35,0.677,0.6825,0.6606,0.4787,42.71
-50,sc_scrat,ScRAT,Bag-of-cells networks,False,26,35,0.6673,0.6876,0.6644,0.4725,43.2
-51,uce4_mean,"UCE 4-layer, mean of cells",Foundation models,False,30,35,0.6653,0.6668,0.6559,0.4716,43.28
-52,scgpt_ctfc+f,"scGPT (whole-human), mean per cell type + composition, late fusion",Foundation models,False,30,35,0.6538,0.6553,0.656,0.4654,43.77
-53,geneformer_v2_mean,"Geneformer V2-104M, mean of cells",Foundation models,False,31,35,0.6711,0.6689,0.6633,0.4577,44.38
-54,sc_hier_ha,Hierarchical attention,Bag-of-cells networks,False,30,35,0.6844,0.6814,0.6698,0.4558,44.54
-55,geneformer_v1_ctfc+f,"Geneformer V1-10M, mean per cell type + composition, late fusion",Foundation models,False,18,35,0.6745,0.6388,0.671,0.4555,44.56
-56,geneformer_v1~cellmlp,"Geneformer V1-10M, per-cell MLP, averaged",Foundation models,False,18,35,0.699,0.6632,0.6811,0.452,44.84
-57,cna,CNA neighbourhood abundance,Published sample representations,False,29,35,0.6773,0.6653,0.6601,0.4479,45.17
-58,best10_genes,Best 10 genes,Simple baselines,False,35,35,0.6668,0.6668,0.6631,0.4477,45.19
-59,uce4_ct,"UCE 4-layer, mean per cell type",Foundation models,False,30,35,0.656,0.6575,0.646,0.4468,45.26
-60,ctpath+f,"Cell type x pathway, one model per cell type",Simple baselines,False,33,35,0.6658,0.6618,0.6589,0.4452,45.39
-61,pca_mean,Mean of cells,Simple baselines,False,35,35,0.6815,0.6815,0.6664,0.4447,45.42
-62,gloscope,GloScope,Published sample representations,False,35,35,0.6764,0.6764,0.6558,0.4421,45.63
-63,finestate_gene_de,"Fine cell state x gene, differential selection",Simple baselines,False,20,35,0.6072,0.6537,0.6,0.4392,45.86
-64,finestate_gene+f,"Fine cell state x gene, one model per state",Simple baselines,False,19,35,0.622,0.662,0.6183,0.4323,46.42
-65,pilot,PILOT,Published sample representations,False,35,35,0.6634,0.6634,0.64,0.4223,47.22
-66,scvi_census_ct,"scVI (Census 2024-02-12), mean per cell type",Foundation models,False,30,35,0.6573,0.6586,0.6465,0.415,47.8
-67,geneformer_v1_mean,"Geneformer V1-10M, mean of cells",Foundation models,False,18,35,0.6899,0.6541,0.6696,0.4117,48.06
-68,scgpt_mean,"scGPT (whole-human), mean of cells",Foundation models,False,30,35,0.6521,0.6536,0.6417,0.4087,48.3
-69,sc_cloudpred,CloudPred,Bag-of-cells networks,False,27,35,0.6402,0.6553,0.6334,0.3899,49.81
-70,scvi_census_mean,"scVI (Census 2024-02-12), mean of cells",Foundation models,False,30,35,0.6552,0.6565,0.643,0.3871,50.03
-71,scitd,scITD-style tensor factors,Published sample representations,False,29,35,0.6807,0.6687,0.6661,0.3809,50.53
-72,ctgene_pair,Cell type x gene pairs,Simple baselines,False,19,35,0.612,0.652,0.6036,0.3806,50.55
-73,ct_pseudobulk,Pseudobulk per cell type,Simple baselines,False,31,35,0.6576,0.6472,0.6305,0.3735,51.12
-74,ctpath,Cell type x pathway,Simple baselines,False,33,35,0.6579,0.6539,0.6525,0.3676,51.59
-75,pseudobulk+gb,"Pseudobulk, boosted trees",Simple baselines,False,31,35,0.6614,0.6511,0.6547,0.3614,52.09
-76,geneformer_v2_ct,"Geneformer V2-104M, mean per cell type",Foundation models,False,31,35,0.6359,0.6337,0.6254,0.3473,53.22
-77,scgpt_ct,"scGPT (whole-human), mean per cell type",Foundation models,False,30,35,0.6215,0.623,0.6143,0.3105,56.16
-78,pumap_mean,"Parametric UMAP, mean of cells",Published sample representations,False,30,35,0.6342,0.6205,0.6225,0.2943,57.45
-79,geneformer_v1_ct,"Geneformer V1-10M, mean per cell type",Foundation models,False,18,35,0.639,0.6032,0.6259,0.2531,60.75
-80,best_gene,Best single gene,Simple baselines,False,35,35,0.6206,0.6206,0.6215,0.2451,61.39
-81,qc,Quality metrics only,Simple baselines,False,35,35,0.5776,0.5776,0.5637,0.2256,62.96
+1,ours_v4,Blocks + bag networks,From the maintainers,True,35,35,0.7204,0.7204,0.7174,0.7221,25.73
+2,ours_v3,Multi-resolution blocks,From the maintainers,True,35,35,0.7185,0.7185,0.7171,0.7198,25.94
+3,simple_all+f,"All simple blocks, late fusion",Simple baselines,False,35,35,0.7103,0.7103,0.7073,0.6576,31.48
+4,simple_all,"All simple blocks, one model",Simple baselines,False,31,35,0.7156,0.7053,0.7005,0.6463,32.48
+5,mil_max~tuned,"Max-pooling network, tuned",Bag-of-cells networks,False,29,35,0.7202,0.7141,0.6993,0.6386,33.17
+6,geneformer_v2~cellmlp,"Geneformer V2-104M, per-cell MLP, averaged",Foundation models,False,31,35,0.7109,0.7088,0.6934,0.6063,36.04
+7,uce33~cellmlp,"UCE 33-layer, per-cell MLP, averaged",Foundation models,False,18,35,0.6626,0.7104,0.639,0.6032,36.32
+8,mil_gated,Gated attention MIL,Bag-of-cells networks,False,31,35,0.7158,0.7055,0.6996,0.603,36.33
+9,pseudobulk+rf,"Pseudobulk, random forest",Simple baselines,False,35,35,0.7033,0.7033,0.6839,0.6017,36.45
+10,mil_acmil,ACMIL,Bag-of-cells networks,False,30,35,0.7111,0.7083,0.6895,0.599,36.69
+11,mil_dtfd,DTFD-MIL,Bag-of-cells networks,False,31,35,0.7146,0.7044,0.6986,0.5976,36.81
+12,mil_abmil,Attention MIL,Bag-of-cells networks,False,35,35,0.7046,0.7046,0.6897,0.5975,36.82
+13,mil_clam,CLAM,Bag-of-cells networks,False,31,35,0.7111,0.7009,0.6979,0.5928,37.24
+14,mil_max@uce33,Max-pooling network,Foundation models,False,18,35,0.6618,0.7097,0.6523,0.5905,37.45
+15,mil_abmil~tuned,"Attention MIL, tuned",Bag-of-cells networks,False,29,35,0.7107,0.7046,0.6907,0.5844,37.99
+16,simple_all+tabpfn,"All simple blocks, TabPFN",Simple baselines,False,35,35,0.6967,0.6967,0.671,0.5796,38.42
+17,ctpca_fc+f,"Mean per cell type + composition, late fusion",Simple baselines,False,35,35,0.6978,0.6978,0.6936,0.5756,38.77
+18,mil_abmil@uce4,Attention MIL,Foundation models,False,31,35,0.7018,0.6997,0.6926,0.5718,39.11
+19,pumap_ctfc+f,"Parametric UMAP, per cell type + composition, late fusion",Published sample representations,False,30,35,0.7075,0.6939,0.7003,0.5701,39.26
+20,mil_trans,Transformer MIL,Bag-of-cells networks,False,29,35,0.7134,0.7073,0.6944,0.5636,39.84
+21,pca~cellmlp,"Per-cell MLP, averaged",Bag-of-cells networks,False,35,35,0.7036,0.7036,0.6858,0.5627,39.92
+22,composition+tabpfn,"Cell-type composition, TabPFN",Simple baselines,False,33,35,0.6946,0.6888,0.6682,0.5605,40.12
+23,uce4~cellmlp,"UCE 4-layer, per-cell MLP, averaged",Foundation models,False,31,35,0.6998,0.6976,0.6819,0.5591,40.24
+24,mil_max,Max-pooling network,Bag-of-cells networks,False,35,35,0.695,0.695,0.6836,0.559,40.25
+25,mil_abmil@path,Attention MIL,Bag-of-cells networks,False,30,35,0.6996,0.6967,0.6851,0.5583,40.32
+26,kme,Kernel mean embedding,Published sample representations,False,35,35,0.6953,0.6953,0.6787,0.5555,40.56
+27,mil_abmil@geneformer_v2,Attention MIL,Foundation models,False,30,35,0.6902,0.692,0.6796,0.554,40.69
+28,mil_max@path,Max-pooling network,Bag-of-cells networks,False,30,35,0.6931,0.6902,0.6791,0.5526,40.82
+29,best10_any,Best 10 features of any kind,Simple baselines,False,35,35,0.683,0.683,0.6805,0.5508,40.98
+30,pseudobulk,Pseudobulk,Simple baselines,False,35,35,0.695,0.695,0.6831,0.5489,41.15
+31,scslide,scSLIDE,Published sample representations,False,29,35,0.7143,0.7024,0.693,0.5486,41.18
+32,mil_max@uce4,Max-pooling network,Foundation models,False,31,35,0.6918,0.6897,0.6843,0.5463,41.38
+33,mil_mean,Mean-pooling network,Bag-of-cells networks,False,35,35,0.695,0.695,0.6817,0.5406,41.89
+34,mil_abmil@uce33,Attention MIL,Foundation models,False,18,35,0.6551,0.7029,0.6453,0.5389,42.04
+35,scgpt~cellmlp,"scGPT (whole-human), per-cell MLP, averaged",Foundation models,False,31,35,0.6871,0.6849,0.6721,0.5338,42.49
+36,geneformer_v2_ctfc+f,"Geneformer V2-104M, mean per cell type + composition, late fusion",Foundation models,False,31,35,0.6749,0.6728,0.6711,0.5334,42.53
+37,pseudobulk+tabpfn,"Pseudobulk, TabPFN",Simple baselines,False,19,35,0.7003,0.6999,0.6689,0.5321,42.64
+38,pulsar_all,"PULSAR all-tissue, donor embedding",Foundation models,False,18,35,0.6383,0.6861,0.6237,0.5293,42.89
+39,scvi_census~cellmlp,"scVI (Census 2024-02-12), per-cell MLP, averaged",Foundation models,False,30,35,0.686,0.6875,0.6694,0.5293,42.89
+40,mil_mean@path,Mean-pooling network,Bag-of-cells networks,False,30,35,0.696,0.6931,0.6791,0.522,43.54
+41,mil_dsmil,DSMIL,Bag-of-cells networks,False,35,35,0.6925,0.6925,0.6768,0.5207,43.65
+42,ct_pseudobulk_comp+f,"Pseudobulk per cell type + composition, late fusion",Simple baselines,False,35,35,0.6843,0.6843,0.6819,0.5144,44.22
+43,pca_mean+tabpfn,"Mean of cells, TabPFN",Simple baselines,False,33,35,0.692,0.688,0.6602,0.5051,45.05
+44,uce4_ctfc+f,"UCE 4-layer, mean per cell type + composition, late fusion",Foundation models,False,31,35,0.6635,0.6613,0.6648,0.5021,45.31
+45,ctgene_de,"Cell type x gene, differential selection",Simple baselines,False,33,35,0.6703,0.6663,0.6576,0.4989,45.59
+46,composition,Cell-type composition,Simple baselines,False,35,35,0.6674,0.6674,0.6599,0.4956,45.89
+47,best10_ctgenes,Best 10 cell type x gene features,Simple baselines,False,35,35,0.6661,0.6661,0.6599,0.4951,45.94
+48,ct_pca_concat,Mean per cell type,Simple baselines,False,35,35,0.683,0.683,0.6727,0.492,46.22
+49,mfa_ct,MOFAcell-style factors,Published sample representations,False,35,35,0.6723,0.6723,0.6577,0.4913,46.27
+50,scvi_census_ctfc+f,"scVI (Census 2024-02-12), mean per cell type + composition, late fusion",Foundation models,False,30,35,0.6655,0.6669,0.6672,0.4903,46.36
+51,sc_hier_cta,Hierarchical cell-type attention,Bag-of-cells networks,False,30,35,0.6931,0.6902,0.6777,0.4873,46.63
+52,mil_abmil@scgpt,Attention MIL,Foundation models,False,31,35,0.6823,0.6801,0.668,0.4849,46.84
+53,pca_tail,Tails of cells,Simple baselines,False,31,35,0.6963,0.6861,0.6729,0.4828,47.03
+54,mil_abmil@scvi_census,Attention MIL,Foundation models,False,29,35,0.677,0.6827,0.6606,0.4821,47.09
+55,pulsar_pbmc,"PULSAR PBMC, donor embedding",Foundation models,False,18,35,0.6288,0.6767,0.6068,0.4779,47.47
+56,sc_scrat,ScRAT,Bag-of-cells networks,False,26,35,0.6673,0.6879,0.6644,0.4744,47.77
+57,uce4_mean,"UCE 4-layer, mean of cells",Foundation models,False,31,35,0.6689,0.6668,0.6583,0.4689,48.27
+58,geneformer_v1~cellmlp,"Geneformer V1-10M, per-cell MLP, averaged",Foundation models,False,23,35,0.6819,0.6675,0.6649,0.4655,48.57
+59,geneformer_v2_mean,"Geneformer V2-104M, mean of cells",Foundation models,False,31,35,0.6711,0.669,0.6633,0.4625,48.84
+60,scgpt_ctfc+f,"scGPT (whole-human), mean per cell type + composition, late fusion",Foundation models,False,31,35,0.6562,0.654,0.6582,0.4625,48.84
+61,uce33_ctfc+f,"UCE 33-layer, mean per cell type + composition, late fusion",Foundation models,False,18,35,0.6048,0.6526,0.6056,0.4604,49.03
+62,sc_hier_ha,Hierarchical attention,Bag-of-cells networks,False,30,35,0.6844,0.6815,0.6698,0.4563,49.39
+63,best10_genes,Best 10 genes,Simple baselines,False,35,35,0.6668,0.6668,0.6631,0.4516,49.8
+64,uce4_ct,"UCE 4-layer, mean per cell type",Foundation models,False,31,35,0.6601,0.6579,0.649,0.45,49.95
+65,ctpath+f,"Cell type x pathway, one model per cell type",Simple baselines,False,33,35,0.6658,0.6618,0.6589,0.4499,49.96
+66,geneformer_v1_ctfc+f,"Geneformer V1-10M, mean per cell type + composition, late fusion",Foundation models,False,23,35,0.6636,0.6492,0.6615,0.4482,50.11
+67,cna,CNA neighbourhood abundance,Published sample representations,False,29,35,0.6773,0.6655,0.6601,0.4481,50.12
+68,pca_mean,Mean of cells,Simple baselines,False,35,35,0.6815,0.6815,0.6664,0.4467,50.24
+69,gloscope,GloScope,Published sample representations,False,35,35,0.6764,0.6764,0.6558,0.4455,50.35
+70,finestate_gene_de,"Fine cell state x gene, differential selection",Simple baselines,False,23,35,0.6314,0.6446,0.6221,0.4265,52.04
+71,uce33_mean,"UCE 33-layer, mean of cells",Foundation models,False,18,35,0.6084,0.6562,0.6012,0.425,52.17
+72,pilot,PILOT,Published sample representations,False,35,35,0.6634,0.6634,0.64,0.4238,52.28
+73,scvi_census_ct,"scVI (Census 2024-02-12), mean per cell type",Foundation models,False,30,35,0.6573,0.6588,0.6465,0.4203,52.6
+74,ctgene_pair,Cell type x gene pairs,Simple baselines,False,22,35,0.6282,0.6559,0.6192,0.4082,53.67
+75,uce33_ct,"UCE 33-layer, mean per cell type",Foundation models,False,18,35,0.5951,0.643,0.5861,0.4022,54.21
+76,finestate_gene+f,"Fine cell state x gene, one model per state",Simple baselines,False,22,35,0.6195,0.6472,0.6157,0.3991,54.48
+77,scgpt_mean,"scGPT (whole-human), mean of cells",Foundation models,False,31,35,0.6521,0.65,0.6416,0.3978,54.59
+78,sc_cloudpred,CloudPred,Bag-of-cells networks,False,27,35,0.6402,0.6556,0.6334,0.3913,55.17
+79,scvi_census_mean,"scVI (Census 2024-02-12), mean of cells",Foundation models,False,30,35,0.6552,0.6566,0.643,0.3906,55.24
+80,scitd,scITD-style tensor factors,Published sample representations,False,29,35,0.6807,0.6688,0.6661,0.3805,56.14
+81,ct_pseudobulk,Pseudobulk per cell type,Simple baselines,False,31,35,0.6576,0.6473,0.6305,0.3729,56.81
+82,ctpath,Cell type x pathway,Simple baselines,False,33,35,0.6579,0.6539,0.6525,0.3721,56.88
+83,pseudobulk+gb,"Pseudobulk, boosted trees",Simple baselines,False,31,35,0.6614,0.6512,0.6547,0.3604,57.93
+84,geneformer_v1_mean,"Geneformer V1-10M, mean of cells",Foundation models,False,23,35,0.656,0.6416,0.642,0.3538,58.51
+85,geneformer_v2_ct,"Geneformer V2-104M, mean per cell type",Foundation models,False,31,35,0.6359,0.6338,0.6254,0.3497,58.88
+86,scgpt_ct,"scGPT (whole-human), mean per cell type",Foundation models,False,31,35,0.6252,0.623,0.6168,0.3104,62.38
+87,pumap_mean,"Parametric UMAP, mean of cells",Published sample representations,False,30,35,0.6342,0.6207,0.6225,0.2949,63.76
+88,best_gene,Best single gene,Simple baselines,False,35,35,0.6206,0.6206,0.6215,0.2453,68.17
+89,geneformer_v1_ct,"Geneformer V1-10M, mean per cell type",Foundation models,False,23,35,0.6249,0.6105,0.6135,0.2431,68.37
+90,qc,Quality metrics only,Simple baselines,False,35,35,0.5776,0.5776,0.5637,0.2275,69.76
