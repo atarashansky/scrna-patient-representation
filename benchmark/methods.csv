@@ -29,19 +29,29 @@ ctgene_de,"Cell type x gene, differential selection",simple,Simple baselines,gen
 ctpath,Cell type x pathway,simple,Simple baselines,genes,"Mean Hallmark pathway score of every cell type, one table, logistic regression.",True,False,33,0.6579090909090909,0.6524585861739215
 ctpath+f,"Cell type x pathway, one model per cell type",simple,Simple baselines,genes,"Mean Hallmark pathway score of every cell type, one classifier per cell type, predictions combined.",True,False,33,0.665839393939394,0.6589054803909314
 pca_mean+tabpfn,"Mean of cells, TabPFN",simple,Simple baselines,PCA,"TabPFN v2, a pretrained tabular model, in place of logistic regression; library defaults, no tuning.",True,False,33,0.6919787878787877,0.6601579383513037
+scvi_census_ct,"scVI (Census 2024-02-12), mean per cell type",fm,Foundation models,scVI (Census 2024-02-12),"Mean of the cell embeddings within each cell type, concatenated.",True,False,32,0.657675,0.6471531144209652
+scvi_census_ctfc+f,"scVI (Census 2024-02-12), mean per cell type + composition, late fusion",fm,Foundation models,scVI (Census 2024-02-12),"One classifier per cell type and one for composition, predictions averaged.",True,False,32,0.66695,0.6684086363271717
+scvi_census_mean,"scVI (Census 2024-02-12), mean of cells",fm,Foundation models,scVI (Census 2024-02-12),Mean of the cell embeddings.,True,False,32,0.6542468750000001,0.6434217292157512
+scvi_census~cellmlp,"scVI (Census 2024-02-12), per-cell MLP, averaged",fm,Foundation models,scVI (Census 2024-02-12),Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,32,0.6873656250000001,0.6712637468236085
 ct_pseudobulk,Pseudobulk per cell type,simple,Simple baselines,genes,"Mean expression within each cell type, concatenated.",True,False,31,0.6575516129032258,0.6305227307686198
 geneformer_v2_ct,"Geneformer V2-104M, mean per cell type",fm,Foundation models,Geneformer V2-104M,"Mean of the cell embeddings within each cell type, concatenated.",True,False,31,0.6359225806451613,0.6253939729118257
 geneformer_v2_ctfc+f,"Geneformer V2-104M, mean per cell type + composition, late fusion",fm,Foundation models,Geneformer V2-104M,"One classifier per cell type and one for composition, predictions averaged.",True,False,31,0.6749258064516129,0.6711071265366435
 geneformer_v2_mean,"Geneformer V2-104M, mean of cells",fm,Foundation models,Geneformer V2-104M,Mean of the cell embeddings.,True,False,31,0.671141935483871,0.6633003983090319
 geneformer_v2~cellmlp,"Geneformer V2-104M, per-cell MLP, averaged",fm,Foundation models,Geneformer V2-104M,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,31,0.7109483870967741,0.6934150354278897
+mil_abmil@path,Attention MIL,mil,Bag-of-cells networks,PCA + pathways,Bag-of-cells network on PCA + pathways.,True,False,31,0.7072161290322581,0.6922888957060168
 mil_abmil@scgpt,Attention MIL,fm,Foundation models,scGPT (whole-human),Bag-of-cells network on the cell embeddings of scGPT (whole-human).,True,False,31,0.6822838709677419,0.6680223681137525
 mil_abmil@uce4,Attention MIL,fm,Foundation models,UCE 4-layer,Bag-of-cells network on the cell embeddings of UCE 4-layer.,True,False,31,0.7018290322580645,0.6925609662769923
+mil_acmil,ACMIL,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,31,0.7177129032258065,0.6961974714150396
 mil_clam,CLAM,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,31,0.7110741935483872,0.6979199841277032
 mil_dtfd,DTFD-MIL,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,31,0.7145774193548388,0.6986353901839448
 mil_gated,Gated attention MIL,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,31,0.7157709677419355,0.69963478769026
+mil_max@path,Max-pooling network,mil,Bag-of-cells networks,PCA + pathways,Bag-of-cells network on PCA + pathways.,True,False,31,0.699683870967742,0.6855287864072876
 mil_max@uce4,Max-pooling network,fm,Foundation models,UCE 4-layer,Bag-of-cells network on the cell embeddings of UCE 4-layer.,True,False,31,0.6918000000000001,0.6842739908548578
+mil_mean@path,Mean-pooling network,mil,Bag-of-cells networks,PCA + pathways,Bag-of-cells network on PCA + pathways.,True,False,31,0.7035225806451612,0.6863980134489004
 pca_tail,Tails of cells,simple,Simple baselines,PCA,5th and 95th percentile of each of the 30 principal components over a patient's cells.,True,False,31,0.6963161290322581,0.6728506400758014
 pseudobulk+gb,"Pseudobulk, boosted trees",simple,Simple baselines,genes,Gradient boosting in place of logistic regression.,True,False,31,0.6614129032258064,0.6547046142368913
+sc_hier_cta,Hierarchical cell-type attention,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,31,0.6995645161290323,0.6844638939372397
+sc_hier_ha,Hierarchical attention,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,31,0.6902483870967742,0.6760085183272083
 scgpt_ct,"scGPT (whole-human), mean per cell type",fm,Foundation models,scGPT (whole-human),"Mean of the cell embeddings within each cell type, concatenated.",True,False,31,0.6251774193548387,0.616784140650434
 scgpt_ctfc+f,"scGPT (whole-human), mean per cell type + composition, late fusion",fm,Foundation models,scGPT (whole-human),"One classifier per cell type and one for composition, predictions averaged.",True,False,31,0.6561645161290323,0.6581854713740357
 scgpt_mean,"scGPT (whole-human), mean of cells",fm,Foundation models,scGPT (whole-human),Mean of the cell embeddings.,True,False,31,0.6521451612903226,0.6415909750377764
@@ -52,43 +62,38 @@ uce4_ctfc+f,"UCE 4-layer, mean per cell type + composition, late fusion",fm,Foun
 uce4_mean,"UCE 4-layer, mean of cells",fm,Foundation models,UCE 4-layer,Mean of the cell embeddings.,True,False,31,0.6688967741935484,0.658290287040205
 uce4~cellmlp,"UCE 4-layer, per-cell MLP, averaged",fm,Foundation models,UCE 4-layer,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,31,0.6997612903225806,0.6819323676784409
 mil_abmil@geneformer_v2,Attention MIL,fm,Foundation models,Geneformer V2-104M,Bag-of-cells network on the cell embeddings of Geneformer V2-104M.,True,False,30,0.6901633333333334,0.6795944905458124
-mil_abmil@path,Attention MIL,mil,Bag-of-cells networks,PCA + pathways,Bag-of-cells network on PCA + pathways.,True,False,30,0.6996233333333333,0.6850776105302042
-mil_acmil,ACMIL,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,30,0.7111366666666668,0.689547844645214
-mil_max@path,Max-pooling network,mil,Bag-of-cells networks,PCA + pathways,Bag-of-cells network on PCA + pathways.,True,False,30,0.6930533333333334,0.679111772097988
-mil_mean@path,Mean-pooling network,mil,Bag-of-cells networks,PCA + pathways,Bag-of-cells network on PCA + pathways.,True,False,30,0.6959833333333333,0.6790884047468703
+mil_trans,Transformer MIL,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,30,0.7208100000000001,0.7011763138436823
 pumap_ctfc+f,"Parametric UMAP, per cell type + composition, late fusion",samplerep,Published sample representations,PCA,,True,False,30,0.7074766666666666,0.700297449688415
 pumap_mean,"Parametric UMAP, mean of cells",samplerep,Published sample representations,PCA,Mean of a learned 2-D-style embedding.,True,False,30,0.6342166666666667,0.6225111234931475
-sc_hier_cta,Hierarchical cell-type attention,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,30,0.6930866666666665,0.6777368734083502
-sc_hier_ha,Hierarchical attention,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,30,0.6844333333333333,0.6697643578270042
-scvi_census_ct,"scVI (Census 2024-02-12), mean per cell type",fm,Foundation models,scVI (Census 2024-02-12),"Mean of the cell embeddings within each cell type, concatenated.",True,False,30,0.6573100000000002,0.6464907919642311
-scvi_census_ctfc+f,"scVI (Census 2024-02-12), mean per cell type + composition, late fusion",fm,Foundation models,scVI (Census 2024-02-12),"One classifier per cell type and one for composition, predictions averaged.",True,False,30,0.6654633333333334,0.6671968732100547
-scvi_census_mean,"scVI (Census 2024-02-12), mean of cells",fm,Foundation models,scVI (Census 2024-02-12),Mean of the cell embeddings.,True,False,30,0.6551766666666669,0.642981670992208
-scvi_census~cellmlp,"scVI (Census 2024-02-12), per-cell MLP, averaged",fm,Foundation models,scVI (Census 2024-02-12),Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,30,0.6860166666666666,0.669396955854481
 cna,CNA neighbourhood abundance,samplerep,Published sample representations,PCA,Principal components of neighbourhood abundance.,True,False,29,0.677348275862069,0.6600965134732759
 mil_abmil@scvi_census,Attention MIL,fm,Foundation models,scVI (Census 2024-02-12),Bag-of-cells network on the cell embeddings of scVI (Census 2024-02-12).,True,False,29,0.6770206896551724,0.6606107316774307
 mil_abmil~tuned,"Attention MIL, tuned",mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA; hyperparameters tuned inside each fold.,True,False,29,0.7107206896551724,0.6907053306818419
 mil_max~tuned,"Max-pooling network, tuned",mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA; hyperparameters tuned inside each fold.,True,False,29,0.7201793103448275,0.699333687432147
-mil_trans,Transformer MIL,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,29,0.7133586206896552,0.6944082218937349
+pseudobulk+tabpfn,"Pseudobulk, TabPFN",simple,Simple baselines,genes,"TabPFN v2, a pretrained tabular model, in place of logistic regression; library defaults, no tuning. The 2,000 genes are first reduced to at most 50 principal components fitted on the training patients.",True,False,29,0.6930793103448276,0.6682722026093743
 scitd,scITD-style tensor factors,samplerep,Published sample representations,genes,Tucker decomposition of patient x cell type x gene.,True,False,29,0.6807000000000001,0.6660878831560313
 scslide,scSLIDE,samplerep,Published sample representations,PCA,"Landmark-density embedding, label-free form.",True,False,29,0.7143172413793103,0.6929641517302031
 sc_cloudpred,CloudPred,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,27,0.6402444444444444,0.6334136291530691
+geneformer_v1_ct,"Geneformer V1-10M, mean per cell type",fm,Foundation models,Geneformer V1-10M,"Mean of the cell embeddings within each cell type, concatenated.",True,False,26,0.6187769230769231,0.6082206044310068
+geneformer_v1_mean,"Geneformer V1-10M, mean of cells",fm,Foundation models,Geneformer V1-10M,Mean of the cell embeddings.,True,False,26,0.6497923076923077,0.6361577945906636
 sc_scrat,ScRAT,mil,Bag-of-cells networks,PCA,Bag-of-cells network on PCA.,True,False,26,0.6672884615384616,0.6644008437093364
-finestate_gene_de,"Fine cell state x gene, differential selection",simple,Simple baselines,genes,"As the cell type x gene row, with 32 and 64 data-driven cell states in place of cell types and 200 genes.",True,False,23,0.6314304347826087,0.6221299444783172
-geneformer_v1_ct,"Geneformer V1-10M, mean per cell type",fm,Foundation models,Geneformer V1-10M,"Mean of the cell embeddings within each cell type, concatenated.",True,False,23,0.6249478260869565,0.6135212018052436
-geneformer_v1_ctfc+f,"Geneformer V1-10M, mean per cell type + composition, late fusion",fm,Foundation models,Geneformer V1-10M,"One classifier per cell type and one for composition, predictions averaged.",True,False,23,0.6636434782608696,0.6614760927055208
-geneformer_v1_mean,"Geneformer V1-10M, mean of cells",fm,Foundation models,Geneformer V1-10M,Mean of the cell embeddings.,True,False,23,0.6560391304347826,0.6419929379387898
-geneformer_v1~cellmlp,"Geneformer V1-10M, per-cell MLP, averaged",fm,Foundation models,Geneformer V1-10M,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,23,0.6819304347826087,0.6648863607094472
-ctgene_pair,Cell type x gene pairs,simple,Simple baselines,genes,"Differences between two genes inside the same cell type, chosen inside each training fold in the manner of top-scoring pairs.",True,False,22,0.6282181818181818,0.6191740505172668
-finestate_gene+f,"Fine cell state x gene, one model per state",simple,Simple baselines,genes,"Mean expression of 200 genes in 32 and 64 data-driven cell states, one classifier per state, predictions combined.",True,False,22,0.6195454545454546,0.6156741248502343
-pseudobulk+tabpfn,"Pseudobulk, TabPFN",simple,Simple baselines,genes,"TabPFN v2, a pretrained tabular model, in place of logistic regression; library defaults, no tuning. The 2,000 genes are first reduced to at most 50 principal components fitted on the training patients.",True,False,19,0.7003368421052631,0.668891968899569
+finestate_gene_de,"Fine cell state x gene, differential selection",simple,Simple baselines,genes,"As the cell type x gene row, with 32 and 64 data-driven cell states in place of cell types and 200 genes.",True,False,25,0.64196,0.6311096778691169
+geneformer_v1_ctfc+f,"Geneformer V1-10M, mean per cell type + composition, late fusion",fm,Foundation models,Geneformer V1-10M,"One classifier per cell type and one for composition, predictions averaged.",True,False,25,0.6600440000000001,0.658353322240646
+geneformer_v1~cellmlp,"Geneformer V1-10M, per-cell MLP, averaged",fm,Foundation models,Geneformer V1-10M,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,25,0.6799680000000001,0.6631450601147997
+ctgene_pair,Cell type x gene pairs,simple,Simple baselines,genes,"Differences between two genes inside the same cell type, chosen inside each training fold in the manner of top-scoring pairs.",True,False,24,0.6426041666666668,0.634354909538014
+finestate_gene+f,"Fine cell state x gene, one model per state",simple,Simple baselines,genes,"Mean expression of 200 genes in 32 and 64 data-driven cell states, one classifier per state, predictions combined.",True,False,24,0.6388291666666667,0.6349584510261347
+pulsar_all,"PULSAR all-tissue, donor embedding",fm,Foundation models,PULSAR,"A donor-level foundation model: a transformer over 1,024 UCE 33-layer cell embeddings that outputs one 512-number embedding per sample, read out with the standard classifier. Used as released, no fine-tuning.",True,False,19,0.6527842105263157,0.6387137852697782
+pulsar_pbmc,"PULSAR PBMC, donor embedding",fm,Foundation models,PULSAR,"A donor-level foundation model: a transformer over 1,024 UCE 33-layer cell embeddings that outputs one 512-number embedding per sample, read out with the standard classifier. Used as released, no fine-tuning. This checkpoint was further pretrained on blood and is run here on every tissue.",True,False,19,0.6414894736842104,0.620164458262178
+uce33_ct,"UCE 33-layer, mean per cell type",fm,Foundation models,UCE 33-layer,"Mean of the cell embeddings within each cell type, concatenated.",True,False,19,0.610142105263158,0.6004869533332063
+uce33_ctfc+f,"UCE 33-layer, mean per cell type + composition, late fusion",fm,Foundation models,UCE 33-layer,"One classifier per cell type and one for composition, predictions averaged.",True,False,19,0.6198263157894738,0.6205673371091015
+uce33_mean,"UCE 33-layer, mean of cells",fm,Foundation models,UCE 33-layer,Mean of the cell embeddings.,True,False,19,0.623636842105263,0.6161938526752643
+uce33~cellmlp,"UCE 33-layer, per-cell MLP, averaged",fm,Foundation models,UCE 33-layer,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,19,0.6734631578947369,0.6504035816412727
 mil_abmil@uce33,Attention MIL,fm,Foundation models,UCE 33-layer,Bag-of-cells network on the cell embeddings of UCE 33-layer.,True,False,18,0.6550555555555556,0.6452670605148204
 mil_max@uce33,Max-pooling network,fm,Foundation models,UCE 33-layer,Bag-of-cells network on the cell embeddings of UCE 33-layer.,True,False,18,0.6618055555555556,0.6522556764228308
-pulsar_all,"PULSAR all-tissue, donor embedding",fm,Foundation models,PULSAR,"A donor-level foundation model: a transformer over 1,024 UCE 33-layer cell embeddings that outputs one 512-number embedding per sample, read out with the standard classifier. Used as released, no fine-tuning.",True,False,18,0.6382722222222221,0.6237428353852723
-pulsar_pbmc,"PULSAR PBMC, donor embedding",fm,Foundation models,PULSAR,"A donor-level foundation model: a transformer over 1,024 UCE 33-layer cell embeddings that outputs one 512-number embedding per sample, read out with the standard classifier. Used as released, no fine-tuning. This checkpoint was further pretrained on blood and is run here on every tissue.",True,False,18,0.6288388888888888,0.606849758175129
-uce33_ct,"UCE 33-layer, mean per cell type",fm,Foundation models,UCE 33-layer,"Mean of the cell embeddings within each cell type, concatenated.",True,False,18,0.5951333333333334,0.5861304988570992
-uce33_ctfc+f,"UCE 33-layer, mean per cell type + composition, late fusion",fm,Foundation models,UCE 33-layer,"One classifier per cell type and one for composition, predictions averaged.",True,False,18,0.6047611111111111,0.6056249716968343
-uce33_mean,"UCE 33-layer, mean of cells",fm,Foundation models,UCE 33-layer,Mean of the cell embeddings.,True,False,18,0.6083666666666666,0.6011826216352227
-uce33~cellmlp,"UCE 33-layer, per-cell MLP, averaged",fm,Foundation models,UCE 33-layer,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,18,0.6625777777777778,0.6389825080667375
+geneformer_v2cls_ct,"Geneformer V2-104M, <cls> embedding, mean per cell type",fm,Foundation models,"Geneformer V2-104M, <cls> embedding","Mean of the cell embeddings within each cell type, concatenated.",True,False,11,0.5969727272727273,0.583279246134171
+geneformer_v2cls_mean,"Geneformer V2-104M, <cls> embedding, mean of cells",fm,Foundation models,"Geneformer V2-104M, <cls> embedding",Mean of the cell embeddings.,True,False,11,0.6495727272727273,0.6357016066335004
+geneformer_v2cls_ctfc+f,"Geneformer V2-104M, <cls> embedding, mean per cell type + composition, late fusion",fm,Foundation models,"Geneformer V2-104M, <cls> embedding","One classifier per cell type and one for composition, predictions averaged.",True,False,10,0.59998,0.5990562603312247
+geneformer_v2cls~cellmlp,"Geneformer V2-104M, <cls> embedding, per-cell MLP, averaged",fm,Foundation models,"Geneformer V2-104M, <cls> embedding",Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,10,0.71957,0.6804164186453086
+mil_abmil@geneformer_v2cls,Attention MIL,fm,Foundation models,"Geneformer V2-104M, <cls> embedding","Bag-of-cells network on the cell embeddings of Geneformer V2-104M, <cls> embedding.",True,False,10,0.66679,0.6547709765943874
 mil_max@scvi_census,Max-pooling network,fm,Foundation models,scVI (Census 2024-02-12),Bag-of-cells network on the cell embeddings of scVI (Census 2024-02-12).,True,False,10,0.65016,0.6306793402980441
 scslide_pls,scSLIDE + PLS,samplerep,Published sample representations,PCA + genes,Landmark-density embedding with its supervised step fitted inside the fold.,True,False,10,0.6549599999999999,0.6218104827388509
 geneformer_v2big_ct,"Geneformer V2-316M, mean per cell type",fm,Foundation models,Geneformer V2-316M,"Mean of the cell embeddings within each cell type, concatenated.",True,False,9,0.7347000000000001,0.7176859131486224
@@ -99,18 +104,13 @@ geneformer_v2cancer_ct,"Geneformer V2-104M CLcancer, mean per cell type",fm,Foun
 geneformer_v2cancer_ctfc+f,"Geneformer V2-104M CLcancer, mean per cell type + composition, late fusion",fm,Foundation models,Geneformer V2-104M CLcancer,"One classifier per cell type and one for composition, predictions averaged.",True,False,9,0.7177777777777777,0.714814877669585
 geneformer_v2cancer_mean,"Geneformer V2-104M CLcancer, mean of cells",fm,Foundation models,Geneformer V2-104M CLcancer,Mean of the cell embeddings.,True,False,9,0.6998444444444444,0.6802869046499619
 geneformer_v2cancer~cellmlp,"Geneformer V2-104M CLcancer, per-cell MLP, averaged",fm,Foundation models,Geneformer V2-104M CLcancer,Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,9,0.7788444444444446,0.7604243982857299
-geneformer_v2cls_ct,"Geneformer V2-104M, <cls> embedding, mean per cell type",fm,Foundation models,"Geneformer V2-104M, <cls> embedding","Mean of the cell embeddings within each cell type, concatenated.",True,False,9,0.5631555555555556,0.5512772515550295
-geneformer_v2cls_ctfc+f,"Geneformer V2-104M, <cls> embedding, mean per cell type + composition, late fusion",fm,Foundation models,"Geneformer V2-104M, <cls> embedding","One classifier per cell type and one for composition, predictions averaged.",True,False,9,0.5760333333333333,0.573619332056832
-geneformer_v2cls_mean,"Geneformer V2-104M, <cls> embedding, mean of cells",fm,Foundation models,"Geneformer V2-104M, <cls> embedding",Mean of the cell embeddings.,True,False,9,0.6155444444444443,0.6074458373416708
-geneformer_v2cls~cellmlp,"Geneformer V2-104M, <cls> embedding, per-cell MLP, averaged",fm,Foundation models,"Geneformer V2-104M, <cls> embedding",Each cell embedding is given its patient's label; cell predictions are averaged.,True,False,9,0.7132333333333334,0.6701021560743783
 mil_max@geneformer_v2,Max-pooling network,fm,Foundation models,Geneformer V2-104M,Bag-of-cells network on the cell embeddings of Geneformer V2-104M.,True,False,9,0.6918222222222222,0.6897934495292668
+mil_max@scgpt,Max-pooling network,fm,Foundation models,scGPT (whole-human),Bag-of-cells network on the cell embeddings of scGPT (whole-human).,True,False,9,0.6663333333333333,0.6606443195467386
 precise,PRECISE,mil,Bag-of-cells networks,genes,Boosted trees on cells with gene selection inside the fold; cell predictions averaged.,True,False,9,0.7089777777777777,0.684981348701041
 geneformer_v2~finetune,"Geneformer V2-104M, fine-tuned",fm,Foundation models,Geneformer V2-104M,The model is fine-tuned on the training patients of each fold.,True,False,8,0.779975,0.7451589189845189
-mil_abmil@geneformer_v2cls,Attention MIL,fm,Foundation models,"Geneformer V2-104M, <cls> embedding","Bag-of-cells network on the cell embeddings of Geneformer V2-104M, <cls> embedding.",True,False,8,0.6620875,0.6511763265669517
 mil_abmil@hvg,Attention MIL,mil,Bag-of-cells networks,genes,Bag-of-cells network on genes.,True,False,7,0.6585285714285715,0.6521770209695743
 mil_ctatt@hvg,Cell-type attention MIL,mil,Bag-of-cells networks,genes,Bag-of-cells network on genes.,True,False,7,0.6631857142857144,0.6478845320150413
 mil_max@hvg,Max-pooling network,mil,Bag-of-cells networks,genes,Bag-of-cells network on genes.,True,False,7,0.6526714285714286,0.6427416208692804
-mil_max@scgpt,Max-pooling network,fm,Foundation models,scGPT (whole-human),Bag-of-cells network on the cell embeddings of scGPT (whole-human).,True,False,7,0.6780571428571428,0.6727345782714548
 mil_mean@hvg,Mean-pooling network,mil,Bag-of-cells networks,genes,Bag-of-cells network on genes.,True,False,7,0.6922857142857143,0.6858376538397436
 mil_mean@scvi_census,Mean-pooling network,fm,Foundation models,scVI (Census 2024-02-12),Bag-of-cells network on the cell embeddings of scVI (Census 2024-02-12).,True,False,7,0.6542142857142856,0.6386740226662339
 mil_ctatt@geneformer_v2,Cell-type attention MIL,fm,Foundation models,Geneformer V2-104M,Bag-of-cells network on the cell embeddings of Geneformer V2-104M.,True,False,6,0.65665,0.6538473288269387
@@ -154,7 +154,7 @@ ours_v1g+f,,unlisted,Not shown on the page,,,False,False,28,0.7185928571428571,0
 ours_v2,,unlisted,Not shown on the page,,,False,False,28,0.7122607142857141,0.6983872716818206
 baselines_all+f,,unlisted,Not shown on the page,,,False,False,27,0.6891444444444446,0.685925275180306
 fm_all+f,,unlisted,Not shown on the page,,,False,False,27,0.6612555555555555,0.6608765756627415
-ours_v1_fm+f,,unlisted,Not shown on the page,,,False,False,26,0.7023038461538461,0.7001106729635101
+ours_v1_fm+f,,unlisted,Not shown on the page,,,False,False,27,0.6986444444444444,0.6964356708336771
 composition~infold,,unlisted,Not shown on the page,,,False,False,3,0.7214333333333333,0.7039730032083756
 ct_pca_concat~infold,,unlisted,Not shown on the page,,,False,False,3,0.8137,0.8145643363728471
 ours_v1+f~infold,,unlisted,Not shown on the page,,,False,False,3,0.7975666666666666,0.799745651806822
