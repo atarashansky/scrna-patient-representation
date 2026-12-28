@@ -131,7 +131,7 @@ def scitd(P, ranks=(10, 20), min_cells=6, frac=0.8, n_var=500, power=0.5, seed=0
     from .methods import _types, _populated
     import warnings
     c = P.c; lab = np.asarray(_types(P)); ns = P.ns; X = c.X.tocsr(); cnt = np.zeros((ns, int(lab.max()) + 1)); np.add.at(cnt, (c.sidx, lab), 1); use = np.flatnonzero(_populated(cnt, min_cells, frac)); slabs, genes = [], []
-    if c.meta.get('logged'): X = X.copy(); X.data = np.expm1(X.data)
+    from .data import linear_values; X = linear_values(X, c.meta)                 # declared transform inverted (base 2 or e), raw counts unchanged
     for j in use:
         ix = np.flatnonzero(lab == j); A = sp.csr_matrix((np.ones(len(ix), np.float32), (c.sidx[ix], np.arange(len(ix)))), shape=(ns, len(ix))); pb = np.asarray((A @ X[ix]).todense(), np.float64)
         have = cnt[:, j] >= min_cells; lib = pb.sum(1, keepdims=True); lib[lib == 0] = 1; pb = np.log1p(pb / lib * 1e4); m = pb[have].mean(0); v = pb[have].var(0, ddof=1); g = (v > 1e-12) & (m > 0)

@@ -350,8 +350,8 @@ afterwards and what was measured. Scripts: `runs/log2fix.sh`, `runs/gfcls_lane.s
   combinations `fm_all+f`, `baselines_all+f`, `ours_v1_fm+f` (which no longer contain scVI blocks for this cohort). The rows as
   they were are in `results/v2_before_log2fix_sade_feldman_2018.csv`.
 - Not done: `fm/geneformer_ft.py` still uses `expm1` (the method is dropped; its three rows for this cohort were set aside with
-  the others and not recomputed). `spr/samplerep2.py:134` (scITD) still uses `expm1` for `logged` cohorts, so the `scitd` row
-  of this cohort still has the wrong base; that is outside the foundation-model rows and was left as it is.
+  the others and not recomputed). `spr/samplerep2.py:134` (scITD) used `expm1` for `logged` cohorts; fixed on 2026-12-28 (it now
+  inverts the declared transform), the block was rebuilt and the `scitd` row of this cohort scored again: 0.517 before, 0.578 after.
 - After the fix the input is still TPM from full-length reads given to models trained mainly on UMI counts (section 11,
   "Plate-based cohort").
 
