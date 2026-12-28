@@ -186,4 +186,4 @@ The rows whose id ends in `+tabpfn` are **Built with PriorLabs-TabPFN** (TabPFN 
 
 ## Licence
 
-Licence: to be decided by the maintainers.
+The code is released under the MIT licence (see `LICENSE`). The cohorts remain the data of their original authors, under the terms of each source; the files in `benchmark/` are derived from them.
