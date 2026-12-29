@@ -22,23 +22,23 @@ table is [`benchmark/leaderboard.csv`](benchmark/leaderboard.csv). The table bel
 <!-- leaderboard:start -->
 | Rank | Method | Family | Cohorts | Mean AUROC | Average rank |
 |---|---|---|---|---|---|
-| 1 | Blocks + bag networks (from the maintainers) (`ours_v4`) | From the maintainers | 35 / 35 | 0.720 | 25.3 |
-| 2 | Multi-resolution blocks (from the maintainers) (`ours_v3`) | From the maintainers | 35 / 35 | 0.719 | 25.6 |
-| 3 | All simple blocks, late fusion (`simple_all+f`) | Simple baselines | 35 / 35 | 0.710 | 31.4 |
-| 4 | All simple blocks, one model (`simple_all`) | Simple baselines | 31 / 35 | 0.706 | 32.3 |
-| 5 | Max-pooling network, tuned (`mil_max~tuned`) | Bag-of-cells networks | 31 / 35 | 0.712 | 34.6 |
-| 6 | Geneformer V2-104M, per-cell MLP, averaged (`geneformer_v2~cellmlp`) | Foundation models | 33 / 35 | 0.709 | 35.0 |
-| 7 | Max-pooling network (`mil_max@uce33`) | Foundation models | 20 / 35 | 0.709 | 35.2 |
-| 8 | Pseudobulk, random forest (`pseudobulk+rf`) | Simple baselines | 35 / 35 | 0.703 | 36.2 |
-| 9 | Gated attention MIL (`mil_gated`) | Bag-of-cells networks | 31 / 35 | 0.706 | 36.3 |
-| 10 | Attention MIL (`mil_abmil`) | Bag-of-cells networks | 35 / 35 | 0.705 | 36.6 |
-| 11 | DTFD-MIL (`mil_dtfd`) | Bag-of-cells networks | 31 / 35 | 0.705 | 36.7 |
-| 12 | UCE 33-layer, per-cell MLP, averaged (`uce33~cellmlp`) | Foundation models | 21 / 35 | 0.708 | 37.1 |
-| 13 | ACMIL (`mil_acmil`) | Bag-of-cells networks | 31 / 35 | 0.708 | 37.1 |
-| 14 | CLAM (`mil_clam`) | Bag-of-cells networks | 31 / 35 | 0.701 | 37.2 |
-| 15 | Attention MIL, tuned (`mil_abmil~tuned`) | Bag-of-cells networks | 29 / 35 | 0.705 | 38.0 |
+| 1 | Blocks + bag networks (from the maintainers) (`ours_v4`) | From the maintainers | 35 / 35 | 0.720 | 27.2 |
+| 2 | Multi-resolution blocks (from the maintainers) (`ours_v3`) | From the maintainers | 35 / 35 | 0.719 | 27.6 |
+| 3 | Geneformer V2-104M, <cls> embedding, per-cell MLP, averaged (`geneformer_v2cls~cellmlp`) | Foundation models | 18 / 35 | 0.739 | 28.9 |
+| 4 | All simple blocks, late fusion (`simple_all+f`) | Simple baselines | 35 / 35 | 0.710 | 34.0 |
+| 5 | All simple blocks, one model (`simple_all`) | Simple baselines | 32 / 35 | 0.706 | 34.4 |
+| 6 | Max-pooling network, tuned (`mil_max~tuned`) | Bag-of-cells networks | 31 / 35 | 0.712 | 37.6 |
+| 7 | Geneformer V2-104M, per-cell MLP, averaged (`geneformer_v2~cellmlp`) | Foundation models | 33 / 35 | 0.709 | 38.0 |
+| 8 | Max-pooling network (`mil_max@uce33`) | Foundation models | 20 / 35 | 0.709 | 38.0 |
+| 9 | Gated attention MIL (`mil_gated`) | Bag-of-cells networks | 31 / 35 | 0.706 | 39.2 |
+| 10 | Pseudobulk, random forest (`pseudobulk+rf`) | Simple baselines | 35 / 35 | 0.703 | 39.5 |
+| 11 | Attention MIL (`mil_abmil`) | Bag-of-cells networks | 35 / 35 | 0.705 | 39.7 |
+| 12 | DTFD-MIL (`mil_dtfd`) | Bag-of-cells networks | 31 / 35 | 0.705 | 39.8 |
+| 13 | CLAM (`mil_clam`) | Bag-of-cells networks | 31 / 35 | 0.701 | 40.0 |
+| 14 | ACMIL (`mil_acmil`) | Bag-of-cells networks | 31 / 35 | 0.708 | 40.2 |
+| 15 | UCE 33-layer, per-cell MLP, averaged (`uce33~cellmlp`) | Foundation models | 21 / 35 | 0.708 | 40.3 |
 
-90 methods with results on at least 18 of 35 cohorts are ranked; 122 methods are on the page. Snapshot of 2026-12-29 01:46.
+98 methods with results on at least 18 of 35 cohorts are ranked; 122 methods are on the page. Snapshot of 2026-12-29 03:46.
 <!-- leaderboard:end -->
 
 Read this table with the limitations below in mind: cohorts are small, differences between neighbouring rows are mostly
