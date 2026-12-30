@@ -38,7 +38,7 @@ table is [`benchmark/leaderboard.csv`](benchmark/leaderboard.csv). The table bel
 | 14 | UCE 33-layer, per-cell MLP, averaged (`uce33~cellmlp`) | Foundation models | 25 / 35 | 0.706 | 42.5 |
 | 15 | DTFD-MIL (`mil_dtfd`) | Bag-of-cells networks | 34 / 35 | 0.701 | 42.6 |
 
-101 methods with results on at least 18 of 35 cohorts are ranked; 123 methods are on the page. Snapshot of 2026-12-30 03:10.
+101 methods with results on at least 18 of 35 cohorts are ranked; 123 methods are on the page. Snapshot of 2026-12-30 05:10.
 <!-- leaderboard:end -->
 
 Read this table with the limitations below in mind: cohorts are small, differences between neighbouring rows are mostly
